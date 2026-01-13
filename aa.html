@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>حاسبة</title>
+  <link rel="stylesheet" href="vvv.css">
+</head>
+
+<body class="vv">
+
+<img src="vv.jpg" id="df"  alt="عذرا">
+<input class="vv"  type="number" placeholder="ادخل الرقمg الاول" id="n1"><br>
+<input class="vv"   type="number" placeholder="ادخل الرقم الثاني" id="n2"><br>
+
+<button class="n"  onclick="vv('+')" >+</button>
+<button class="n" onclick="vv('-')" >-</button>
+<button class="n"   onclick="vv('*')">*</button>
+<button class="n" onclick="vv('%')">%</button>
+<button class="n"  onclick="aa()">=</button>
+
+<div id="demo"></div>
+
+<script>
+  alert("مرحبا بك");
+  confirm("هل انت متاكد؟")
+  prompt("ادخل رقمك")
+let op = "";
+
+function vv(o) {
+  op = o;
+}
+
+function aa() {
+  let n1 = Number(document.getElementById("n1").value);
+  let n2 = Number(document.getElementById("n2").value);
+  let text = 0;
+
+  if (op === "+") {
+    text = n1 + n2;
+  } else if (op === "-") {
+    text = n1 - n2;
+  } else if (op === "*") {
+    text = n1 * n2;
+  } else if (op === "%") {
+    text = n1 % n2;
+  } else {
+    alert("اختر العملية");
+    return;
+  }
+
+  document.getElementById("demo").innerText = "result=" + text;
+}
+</script>
+
+</body>
+</html>
